@@ -48,14 +48,14 @@ Why pure functions ?
 
 ### 3. First class and higher order function
 
-First class functions are functions which can be treated as 'value'
+**First class functions** are functions which can be treated as 'value'
 
     It can be assigned to a value
     It can be passed to another function
 
-`def doubler(i:Int):Int = {i*2}
-//Assign to a variable
-var d = doubler(_)`
+`def doubler(i:Int):Int = {i*2}'
+`//Assign to a variable`
+`var d = doubler(_)`
 
 `var r = 1 to 10`
 
@@ -65,9 +65,9 @@ var d = doubler(_)`
 
 `r.map(d)`
 
-    It can be returned from a function
+It can be returned from a function
 
-Higher order functions
+**Higher order functions**
 
 A function that does at least one of the following is higher order function
 
@@ -129,7 +129,8 @@ One way (immutable approach) to deal with above problem is converting / transfor
 
 Immutable approach will suggest to program without 'var' most of the time. How?
 
-"A functional programmer challenges every mutable use and finds immutable alternate"
+> A functional programmer challenges every mutable use and finds immutable alternate
+
 6. Recursion and tail recursion
 Edit
 

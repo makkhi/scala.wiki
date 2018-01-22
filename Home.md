@@ -54,13 +54,13 @@ First class functions are functions which can be treated as 'value'
     It can be assigned to a value
     It can be passed to another function
 
-def doubler(i:Int):Int = {i*2}
-// Assign to a variable
-var d = doubler(_)
-var r = 1 to 10
-// pass to a function
-r.map(doubler)
-r.map(d)
+`def doubler(i:Int):Int = {i*2}`
+`// Assign to a variable`
+`var d = doubler(_)`
+`var r = 1 to 10`
+`// pass to a function`
+`r.map(doubler)`
+`r.map(d)`
 
     It can be returned from a function
 

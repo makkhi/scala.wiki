@@ -77,11 +77,11 @@ A function that does at least one of the following is higher order function
 ### 4. Anonymous function
 
 
-def trippler(i : Int): Int = {i*3}
+`def trippler(i : Int): Int = {i*3}`
 
-Anonymous (i : Int) => {i*3}:Int 
+`Anonymous (i : Int) => {i*3}:Int `
 
-=> - Function Literal
+> => Function Literal
 
 Usage of anonymous function - Only to be used once.
 

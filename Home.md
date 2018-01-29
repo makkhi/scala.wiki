@@ -90,28 +90,29 @@ There might be scenarios where we want to create inline function.
 // In following function return type of getFunc
 // will be inferred by scala that is another function
 
-def getFunc(i : Int) = (i:Int) =>{
+`def getFunc(i : Int) = (i:Int) =>{`
 
-  def doubler(i : Int) = (i : Int) => {i*2}
-  def trippler(i : Int) = (i : Int) =>{i*3}
+  `def doubler(i : Int) = (i : Int) => {i*2}`
+  `def trippler(i : Int) = (i : Int) =>{i*3}`
 
-  if(i < 5)
-    doubler(i)
-  else
-    trippler(i)
-}
+  `if(i < 5)`
+    `doubler(i)`
+  `else`
+    `trippler(i)`
+`}`
 
-val range = 1 to 10
-range.map(getFunc(-4))
+`val range = 1 to 10`
 
-def getFuncAnonymous(i : Int) = (i:Int) =>{
-  if(i < 5){
-    {i*2}
-  }else
-    {i*3}
-}
+`range.map(getFunc(-4))`
 
-range.map(getFuncAnonymous(10))
+`def getFuncAnonymous(i : Int) = (i:Int) =>{`
+  `if(i < 5){`
+    `{i*2}`
+  `}else`
+    `{i*3}`
+`}`
+
+`range.map(getFuncAnonymous(10))`
 
 ### 5. Immutability
 

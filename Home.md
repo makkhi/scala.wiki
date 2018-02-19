@@ -132,8 +132,7 @@ Immutable approach will suggest to program without 'var' most of the time. How?
 
 > A functional programmer challenges every mutable use and finds immutable alternate
 
-6. Recursion and tail recursion
-Edit
+### 6. Recursion and tail recursion
 
 Scala provides constructs and tricks to minimize mutability
 
@@ -177,10 +176,8 @@ def factorial_tail(n : Int, f:Int ): Int = {
 // It will optimize implementation
 // it to standard loop
 
-Other features
-Edit
-Abstraction
-Edit
+### Other features
+**Abstraction**
 
 def forEach(a:Array[String],f:String => Unit) = {
 var i=0

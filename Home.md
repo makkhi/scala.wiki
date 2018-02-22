@@ -179,16 +179,16 @@ def factorial_tail(n : Int, f:Int ): Int = {
 ### Other features
 **Abstraction**
 
-def forEach(a:Array[String],f:String => Unit) = {
-var i=0
-  for(i <- 0 to a.length-1){
-    f(a(i))
-  }
-}
+`def forEach(a:Array[String],f:String => Unit) = {`
+`var i=0`
+  `for(i <- 0 to a.length-1){`
+    `f(a(i))`
+  `}`
+`}`
 
-var customer = Array("oggy","jack")
-def f(s : String) = {
-  print(s)
-}
+`var customer = Array("oggy","jack")`
+`def f(s : String) = {`
+  `print(s)`
+`}`
 
-forEach(customer,f)
+`forEach(customer,f)`

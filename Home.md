@@ -151,44 +151,64 @@ def factorial(i:Int) : Int ={
 // Recursive replacement to minimize use of
 // mutable variables
 
-def factorial_rec(i:Int) : Int = {
+`def factorial_rec(i:Int) : Int = {`
 
-if(i==1){
-return 1;
-}else {
-  return i * factorial_rec (i - 1)
-}
-}
+
+`if(i==1){`
+
+`return 1;`
+
+`}else {`
+
+  `return i * factorial_rec (i - 1)`
+
+`}`
+
+`}`
 
 // Recursion can be optimized
 // to avoid stack exception with the help of
 // tail recursion (as scala provides tricks)
 
-def factorial_tail(n : Int, f:Int ): Int = {
+`def factorial_tail(n : Int, f:Int ): Int = {`
 
-  if(n <=0){
-    return f
-  }else{
-    factorial_tail(n-1,n*f)
-  }
-}
+  `if(n <=0){`
+
+    `return f`
+
+  `}else{`
+
+    `factorial_tail(n-1,n*f)`
+
+  `}`
+
+`}`
 // When scala compiler sees tail recursion
 // It will optimize implementation
 // it to standard loop
 
 ### Other features
+
 **Abstraction**
 
 `def forEach(a:Array[String],f:String => Unit) = {`
+
 `var i=0`
+
   `for(i <- 0 to a.length-1){`
+
     `f(a(i))`
+
   `}`
+
 `}`
 
 `var customer = Array("oggy","jack")`
+
 `def f(s : String) = {`
+
   `print(s)`
+
 `}`
 
 `forEach(customer,f)`
